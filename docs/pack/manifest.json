@@ -14,6 +14,11 @@
   "motd": "<h2>Season 0: Tingen</h2><p>Choose <b>Standard</b> for Beyonder Shaders (shadows, red moonlight, gaslight and fog) or <b>Lite</b> for older computers. Press <b>V</b> to open your Spirit Vision.</p>",
   "news": [
     {
+      "title": "No more land through walls",
+      "date": "2026-12-06",
+      "body": "<p>Pack 0.13.2: the far-off land Distant Horizons draws, distant water above all, could show through walls and roofs nearby. It now gives way to anything real in front of it.</p>"
+    },
+    {
       "title": "Distant Horizons works",
       "date": "2026-12-06",
       "body": "<p>Pack 0.13.1: Distant Horizons shows the far-off land again. Beyonder Shaders hadn't supported it, so Iris switched it off; now the shaders draw the distant terrain with the same hazy sun, red moonlight and coal-smoke fog as everything near you, and it fades into the real chunks inside your render distance. By day you can see the skyline across the hills; at night the fog still swallows it.</p><p>Servers now run Distant Horizons too, so it can send players the land they haven't visited instead of only what they've already loaded. Server owners: restart the server with start.bat and it picks it up.</p>"
