@@ -14,6 +14,11 @@
   "motd": "<h2>Season 0: Tingen</h2><p>Choose <b>Standard</b> for Beyonder Shaders (shadows, red moonlight, gaslight and fog) or <b>Lite</b> for older computers. Press <b>V</b> to open your Spirit Vision.</p>",
   "news": [
     {
+      "title": "A firmer foundation",
+      "date": "2026-12-06",
+      "body": "<p>Pack 0.13.0 is a groundwork release: the mod has been rebuilt underneath so new pathways, powers and places can be added cleanly.</p><p>Character names are now unique on the whole server, even for players who are offline. /beyonder build places any of the city's own buildings: terrace houses, a shop, a pub, a tenement, a townhouse, a villa, a warehouse, a shack and a factory. Other players no longer receive your Spirituality, digestion or loss of control, only your pathway and Sequence for your halo. Every piece of text in the game now comes from the language file, ready for translations.</p><p>Server owners: the balance numbers (Spirituality, digestion pace, loss of control, ability costs and cooldowns) are in serverconfig/beyonder-server.toml in each world, so they can be tuned without an update.</p>"
+    },
+    {
       "title": "A proper potion belt",
       "date": "2026-11-28",
       "body": "<p>Pack 0.12.4: whatever is in your belt slots is now bunched together on the front-left corner of your waist, tucked in beside your arm, clear of the revolver holster on your right. Nothing sits on the front of your body or round the back any more, and the bunch lies against your coat or armour instead of hanging loose.</p>"
