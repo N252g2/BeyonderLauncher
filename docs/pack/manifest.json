@@ -14,6 +14,11 @@
   "motd": "<h2>Season 0: Tingen</h2><p>Choose <b>Standard</b> for Beyonder Shaders (shadows, red moonlight, gaslight and fog) or <b>Lite</b> for older computers. Press <b>V</b> to open your Spirit Vision.</p>",
   "news": [
     {
+      "title": "Powers you can see",
+      "date": "2026-12-07",
+      "body": "<p>Pack 0.15.0: every power now has effects of its own, drawn by Beyonder instead of borrowed from Minecraft. A magic circle turns at your feet when you use a power, in your pathway's colour. Cards streak to their mark, air bullets push a ring of pressure ahead of them, a Warrior's Cleaving Blow cuts a crescent of light, Door Opening raises a doorway of light, the Arbiter's Halt sweeps a ring over the ground, and drinking a potion lights a column and a great circle around you. Hits flash, guns flare and leave tracers, brewing swirls, and losing control bursts into black smoke.</p><p>They stay modest at Sequence 9 and grow with every Sequence you climb. They respect the game's Particles setting, and with Beyonder Shaders they glow and bloom without hard edges.</p>"
+    },
+    {
       "title": "Every pathway opens",
       "date": "2026-12-07",
       "body": "<p>Pack 0.14.0: all twenty-two pathways can now be walked to their first Sequence. Alongside the Seer come the Apprentice, Marauder, Spectator, Bard, Sailor, Reader, Secrets Suppliant, Sleepless, Corpse Collector, Warrior, Assassin, Hunter, Mystery Pryer, Savant, Monster, Planter, Apothecary, Criminal, Prisoner, Lawyer and Arbiter, each with its own potion, a power for the ability wheel (the Sleepless rely on their nights) and its own way of acting.</p><p>Their formulas and ingredients come from the creatures and places that suit them: endermen for the Apprentice, phantoms for the Sleepless, drowned and shipwrecks for the Sailor, strongholds, mansions, temples and village houses. Tingen's own chests and barrels now hold coins, odds and ends and the occasional formula too.</p>"
