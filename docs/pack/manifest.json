@@ -14,6 +14,11 @@
   "motd": "<h2>Season 0: Tingen</h2><p>Choose <b>Standard</b> for Beyonder Shaders (shadows, red moonlight, gaslight and fog) or <b>Lite</b> for older computers. Press <b>V</b> to open your Spirit Vision.</p>",
   "news": [
     {
+      "title": "Every pathway opens",
+      "date": "2026-12-07",
+      "body": "<p>Pack 0.14.0: all twenty-two pathways can now be walked to their first Sequence. Alongside the Seer come the Apprentice, Marauder, Spectator, Bard, Sailor, Reader, Secrets Suppliant, Sleepless, Corpse Collector, Warrior, Assassin, Hunter, Mystery Pryer, Savant, Monster, Planter, Apothecary, Criminal, Prisoner, Lawyer and Arbiter, each with its own potion, a power for the ability wheel (the Sleepless rely on their nights) and its own way of acting.</p><p>Their formulas and ingredients come from the creatures and places that suit them: endermen for the Apprentice, phantoms for the Sleepless, drowned and shipwrecks for the Sailor, strongholds, mansions, temples and village houses. Tingen's own chests and barrels now hold coins, odds and ends and the occasional formula too.</p>"
+    },
+    {
       "title": "No more land through walls",
       "date": "2026-12-06",
       "body": "<p>Pack 0.13.2: the far-off land Distant Horizons draws, distant water above all, could show through walls and roofs nearby. It now gives way to anything real in front of it.</p>"
