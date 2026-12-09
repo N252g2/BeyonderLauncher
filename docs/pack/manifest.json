@@ -14,6 +14,11 @@
   "motd": "<h2>Season 0: Tingen</h2><p>Choose <b>Standard</b> for Beyonder Shaders (shadows, red moonlight, gaslight and fog) or <b>Lite</b> for older computers. Press <b>V</b> to open your Spirit Vision.</p>",
   "news": [
     {
+      "title": "Freed monsters keep their pathway",
+      "date": "2026-12-09",
+      "body": "<p>Pack 0.18.1: a monster brought down by another player no longer turns back into a mortal. You are human again on your own pathway, two Sequences lower (a Magician comes back as a Seer), and you start digesting your new potion over. Nobody falls past Sequence 9. Your corruption and its gifts stay, as before.</p>"
+    },
+    {
       "title": "Death and corruption",
       "date": "2026-12-08",
       "body": "<p>Pack 0.18.0: dying matters now. Every Beyonder has one <b>trial life</b>. The first death is survived, with a warning. Die again, or lose control at any time, and you rise where you fell as a <b>monster</b>: bigger and stronger, with blood-red eyes and a red name, kin to every hostile creature, and unable to drink potions, brew or trade. You play as the monster until another player brings you down. Then you are human again, a mortal once more.</p><p>Corruption has its own path. As a monster you earn corruption by surviving (twice as fast under the crimson moon) and by hunting, players most of all. It climbs through five ranks: Tainted, Defiled, Twisted, Abomination and Calamity. Each rank makes your monster stronger and leaves a gift that stays for good, even after you are human again: more health, blows that heal you, monsters that lose interest in you, power under the crimson moon, and at the top a killing blow you shrug off once a day.</p><p>Your trial life and corruption show in the Beyonder panel. Trial lives come back only when the admins send a life wave.</p>"
