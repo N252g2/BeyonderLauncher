@@ -91,6 +91,10 @@ def modrinth_files(projects):
         resolved[v["project_id"]] = {"url": f["url"], "name": f["filename"], "hashes": hashes, "size": size,
                                      "server": project in SPEC.get("serverMods", [])}
         print(f"Modrinth {v['project_id']}: {f['filename']}")
+        if "neoforge" not in v.get("loaders", []):
+            # A Fabric jar another mod loads for us (Voxy, through Roxy): its Fabric dependencies are
+            # that mod's business, and Fabric API or Fabric Sodium would break a NeoForge game.
+            continue
         for dep in v.get("dependencies", []):
             if dep.get("dependency_type") == "required" and dep.get("project_id") not in resolved:
                 queue.append((dep.get("project_id"), dep.get("version_id")))

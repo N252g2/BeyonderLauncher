@@ -14,6 +14,11 @@
   "motd": "<h2>Season 0: Tingen</h2><p>Choose <b>Standard</b> for Beyonder Shaders (shadows, red moonlight, gaslight and fog) or <b>Lite</b> for older computers. Press <b>V</b> to open your Spirit Vision.</p>",
   "news": [
     {
+      "title": "Voxy replaces Distant Horizons",
+      "date": "2026-12-09",
+      "body": "<p>Pack 0.21.0: far-off terrain now comes from Voxy instead of Distant Horizons (Standard edition). In singleplayer, Voxy SeedGen fills the horizon from the world seed in under a minute; on the server, LOD Server Support sends distant terrain to everyone, including the city. Beyonder Shaders light and fog Voxy's terrain like the rest of the world. Voxy runs on NeoForge through Roxy and needs a graphics card with OpenGL 4.6. Mouse Tweaks is in both editions too: drag to spread or collect items, scroll to move them.</p>"
+    },
+    {
       "title": "The night train to Tingen",
       "date": "2026-12-09",
       "body": "<p>Pack 0.20.0: loading screens of our own. While you connect, load terrain or wait for a world, the night train crosses a stone viaduct over the river under the red moon, wheels turning, smoke streaming back and telegraph poles whipping past. Tips come as cuttings from the Tingen Evening Gazette, a new one every few seconds, and a brass bar at the bottom right shows how far along you are. Prefer Minecraft's own screens? Turn it off under Mods &gt; Beyonder &gt; Config.</p>"

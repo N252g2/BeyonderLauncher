@@ -1,5 +1,5 @@
 {
-  "version": "0.20.0",
+  "version": "0.21.0",
   "minecraft": "1.21.1",
   "neoforge": "latest",
   "modRepo": "N252g2/BeyonderMod",
@@ -10,7 +10,7 @@
     {
       "id": "standard",
       "name": "Standard",
-      "description": "Beyonder Shaders (soft shadows, red moonlight, flickering gaslight, coal-smoke fog, lamp glow) plus Distant Horizons, sound physics and ambient sounds, Ambient Environment, Particular particles and Interactive Foliage. Needs a dedicated graphics card.",
+      "description": "Beyonder Shaders (soft shadows, red moonlight, flickering gaslight, coal-smoke fog, lamp glow) plus Voxy far-off terrain (through Roxy, with Voxy SeedGen and LOD Server Support), sound physics and ambient sounds, Ambient Environment, Particular particles and Interactive Foliage. Needs a dedicated graphics card.",
       "recommendedMemoryMB": 6144,
       "shaderpack": true,
       "modrinth": [
@@ -23,7 +23,10 @@
         "searchables",
         "cubes-without-borders",
         "iris",
-        "distanthorizons",
+        "roxy",
+        "voxy-seedgen",
+        "lod-server-support",
+        "mouse-tweaks",
         "sound-physics-remastered",
         "ambientsounds",
         "ambient-environment",
@@ -34,7 +37,7 @@
     {
       "id": "lite",
       "name": "Lite",
-      "description": "The core game with the performance mods (Sodium, Lithium, FerriteCore, Dynamic FPS) and voice chat; no shaders or extra visual and sound mods. The Tingen color grade, fog and Spirit Vision still apply. Runs on most computers.",
+      "description": "The core game with the performance mods (Sodium, Lithium, FerriteCore, Dynamic FPS), voice chat and Mouse Tweaks; no shaders or extra visual and sound mods. The Tingen color grade, fog and Spirit Vision still apply. Runs on most computers.",
       "recommendedMemoryMB": 4096,
       "shaderpack": false,
       "modrinth": [
@@ -45,7 +48,8 @@
         "simple-voice-chat",
         "controlling",
         "searchables",
-        "cubes-without-borders"
+        "cubes-without-borders",
+        "mouse-tweaks"
       ]
     }
   ],
@@ -53,6 +57,6 @@
     "simple-voice-chat",
     "lithium",
     "ferrite-core",
-    "distanthorizons"
+    "lod-server-support"
   ]
 }
