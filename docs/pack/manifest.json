@@ -14,6 +14,11 @@
   "motd": "<h2>Season 0: Tingen</h2><p>Choose <b>Standard</b> for Beyonder Shaders (shadows, red moonlight, gaslight and fog) or <b>Lite</b> for older computers. Press <b>V</b> to open your Spirit Vision.</p>",
   "news": [
     {
+      "title": "The Tab menu, friends, parties and companies",
+      "date": "2026-12-09",
+      "body": "<p>Pack 0.22.0 (Beyonder mod 0.20.0): Tab now opens Beyonder's own menu in place of the player list. <b>Character</b> shows your pathway as a ladder from Sequence 9 to 0, with each Sequence's powers, their cost and cooldown, how to digest your potion, your Spirituality, loss of control, trial life and corruption. <b>Map</b> shows Tingen as an inked city plan with its streets, rivers and landmarks lettered on, and the land you've explored outside it; drag to look around, scroll to zoom, and your party shows up on it. <b>Friends</b>, <b>Party</b> (up to six, /p to talk) and <b>Company</b> (your guild: a name, a 2 to 4 letter tag, officers, a message of the day, /c to talk) all work from the menu or by command. <b>Players</b> lists who's online and <b>Guide</b> lists the keys and commands.</p><p>Minecraft's own menus and settings screens now match the title screen: brass-framed buttons, sliders and boxes, IM Fell lettering and the night over Tingen behind them. You can switch both back in the mod's client settings.</p>"
+    },
+    {
       "title": "Voxy replaces Distant Horizons",
       "date": "2026-12-09",
       "body": "<p>Pack 0.21.0: far-off terrain now comes from Voxy instead of Distant Horizons (Standard edition). In singleplayer, Voxy SeedGen fills the horizon from the world seed in under a minute; on the server, LOD Server Support sends distant terrain to everyone, including the city. Beyonder Shaders light and fog Voxy's terrain like the rest of the world. Voxy runs on NeoForge through Roxy and needs a graphics card with OpenGL 4.6. Mouse Tweaks is in both editions too: drag to spread or collect items, scroll to move them.</p>"
