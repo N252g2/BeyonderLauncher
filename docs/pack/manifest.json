@@ -14,6 +14,11 @@
   "motd": "<h2>Season 0: Tingen</h2><p>Choose <b>Standard</b> for Beyonder Shaders (shadows, red moonlight, gaslight and fog) or <b>Lite</b> for older computers. Press <b>V</b> to open your Spirit Vision.</p>",
   "news": [
     {
+      "title": "The night train to Tingen",
+      "date": "2026-12-09",
+      "body": "<p>Pack 0.20.0: loading screens of our own. While you connect, load terrain or wait for a world, the night train crosses a stone viaduct over the river under the red moon, wheels turning, smoke streaming back and telegraph poles whipping past. Tips come as cuttings from the Tingen Evening Gazette, a new one every few seconds, and a brass bar at the bottom right shows how far along you are. Prefer Minecraft's own screens? Turn it off under Mods &gt; Beyonder &gt; Config.</p>"
+    },
+    {
       "title": "Title screen touch-ups",
       "date": "2026-12-09",
       "body": "<p>Pack 0.19.2: the watcher's top hat now sits properly on his head, and the gas lamp and the big chimney stand on the rooftop instead of hanging just above it.</p>"
