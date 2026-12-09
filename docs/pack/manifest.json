@@ -1,7 +1,7 @@
 {
   "formatVersion": 1,
-  "packVersion": "0.21.0",
-  "mrpackUrl": "https://n252g2.github.io/BeyonderLauncher/pack/Beyonder-0.21.0-standard.mrpack",
+  "packVersion": "0.22.0",
+  "mrpackUrl": "https://n252g2.github.io/BeyonderLauncher/pack/Beyonder-0.22.0-standard.mrpack",
   "server": "mcgraw-hv.tun.ply.gg",
   "serverName": "Tingen (test server)",
   "season": "Season 0",
@@ -182,16 +182,16 @@
       "id": "standard",
       "name": "Standard",
       "description": "Beyonder Shaders (soft shadows, red moonlight, flickering gaslight, coal-smoke fog, lamp glow) plus Voxy far-off terrain (through Roxy, with Voxy SeedGen and LOD Server Support), sound physics and ambient sounds, Ambient Environment, Particular particles and Interactive Foliage. Needs a dedicated graphics card.",
-      "mrpackUrl": "https://n252g2.github.io/BeyonderLauncher/pack/Beyonder-0.21.0-standard.mrpack",
+      "mrpackUrl": "https://n252g2.github.io/BeyonderLauncher/pack/Beyonder-0.22.0-standard.mrpack",
       "recommendedMemoryMB": 6144
     },
     {
       "id": "lite",
       "name": "Lite",
       "description": "The core game with the performance mods (Sodium, Lithium, FerriteCore, Dynamic FPS), voice chat and Mouse Tweaks; no shaders or extra visual and sound mods. The Tingen color grade, fog and Spirit Vision still apply. Runs on most computers.",
-      "mrpackUrl": "https://n252g2.github.io/BeyonderLauncher/pack/Beyonder-0.21.0-lite.mrpack",
+      "mrpackUrl": "https://n252g2.github.io/BeyonderLauncher/pack/Beyonder-0.22.0-lite.mrpack",
       "recommendedMemoryMB": 4096
     }
   ],
-  "modBuild": "v0.19.1-build.142"
+  "modBuild": "v0.20.0-build.149"
 }
