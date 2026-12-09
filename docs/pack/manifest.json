@@ -14,6 +14,11 @@
   "motd": "<h2>Season 0: Tingen</h2><p>Choose <b>Standard</b> for Beyonder Shaders (shadows, red moonlight, gaslight and fog) or <b>Lite</b> for older computers. Press <b>V</b> to open your Spirit Vision.</p>",
   "news": [
     {
+      "title": "Title screen touch-ups",
+      "date": "2026-12-09",
+      "body": "<p>Pack 0.19.1: the watcher's top hat now sits properly on his head, and the stray spots around the title screen are gone. Window lights no longer float in the fog, smoke rises in soft puffs, the rain falls in clean streaks, and the fog and lamplight are smooth instead of speckled.</p>"
+    },
+    {
       "title": "A new title screen",
       "date": "2026-12-09",
       "body": "<p>Pack 0.19.0: Beyonder now opens on its own title screen, a painted night over Tingen under the red moon, and it never stands still. Rain comes and goes in showers, lightning forks behind the city with thunder after it, fog rolls through the streets, crows cross the moon and a watcher stands on the ridge with his coat blowing in the wind. The cathedral clock keeps your real time. A <b>Return to</b> button takes you straight back to the last server you played on. Prefer the old menu? Turn it off under Mods &gt; Beyonder &gt; Config.</p>"
