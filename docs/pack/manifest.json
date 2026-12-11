@@ -14,6 +14,11 @@
   "motd": "<h2>Season 0: Tingen</h2><p>Choose <b>Standard</b> for Beyonder Shaders (shadows, red moonlight, gaslight and fog) or <b>Lite</b> for older computers. Press <b>V</b> to open your Spirit Vision.</p>",
   "news": [
     {
+      "title": "Steadier legs, truer blades",
+      "date": "2026-12-11",
+      "body": "<p>Pack 0.30.0 (Beyonder mod 0.28.0): walking and sword fixes.</p><ul><li><b>Legs stay under you.</b> Turning the camera while walking no longer reads as a sidestep, so legs stop kicking out sideways. Toes turn out and feet spread only when standing, and every bearing sways less from side to side.</li><li><b>Weapons follow the swing.</b> In third person a blade now cocks back on the wind-up, runs out along the arm through the blow and finishes ahead of it. Cuts across lie flat and chops come down upright. Thrusts and guards look as before.</li></ul><p>Server owners: restart the server after updating.</p>"
+    },
+    {
       "title": "Faces that move",
       "date": "2026-12-10",
       "body": "<p>Pack 0.29.0 (Beyonder mod 0.27.0): faces that move.</p><ul><li><b>Blinking and glances.</b> Characters blink, now and then twice, glance about, look with their eyes at whoever comes near, and lead a turn with their eyes.</li><li><b>Talking.</b> Mouths move when someone chats, and with voice chat they move as people speak, opening wider the louder they are.</li><li><b>Expressions.</b> A wince and gritted teeth when hit, a scream on a long fall, chewing, eyes shut to drink, a yawn mid-stretch, panting and flushed cheeks after a long sprint, held breath under water, worried brows when badly hurt, and a fight face for each bearing: the Gentleman stays composed, the Dockhand roars, the Scholar looks out of his depth. Eyes light up while casting or with Spirit Vision. Monsters stare and bare their teeth.</li><li><b>Bearings show in the face too:</b> a gentleman's half smirk, a lady's smile, a scholar's tired eyes, and each fidget has its own look (the watch, the tipped hat, the knuckle crack, the chin rub).</li><li>Don't like it? Turn off 'Facial expressions' under Mods, Beyonder, Config.</li></ul>"
