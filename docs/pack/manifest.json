@@ -14,6 +14,11 @@
   "motd": "<h2>Season 0: Tingen</h2><p>Choose <b>Standard</b> for Beyonder Shaders (shadows, red moonlight, gaslight and fog) or <b>Lite</b> for older computers. Press <b>V</b> to open your Spirit Vision.</p>",
   "news": [
     {
+      "title": "Mouths only move to talk",
+      "date": "2026-12-11",
+      "body": "<p>Pack 0.30.1 (Beyonder mod 0.28.1): mouths only move when people talk.</p><ul><li><b>Talking only.</b> A character's mouth now moves only when they chat or speak on voice chat, and stays shut the rest of the time. Resting smiles and smirks, gritted teeth, fight roars, panting, chewing, yawns and screams are gone.</li><li><b>Eyes and brows stay expressive.</b> Blinks, glances, winces, glares, wide eyes, shut eyes, flushed cheeks and glowing eyes all still show.</li><li><b>Talking always shows.</b> The mouth now moves when you talk while eating, hurt or in bed too.</li></ul><p>Server owners: restart the server after updating.</p>"
+    },
+    {
       "title": "Steadier legs, truer blades",
       "date": "2026-12-11",
       "body": "<p>Pack 0.30.0 (Beyonder mod 0.28.0): walking and sword fixes.</p><ul><li><b>Legs stay under you.</b> Turning the camera while walking no longer reads as a sidestep, so legs stop kicking out sideways. Toes turn out and feet spread only when standing, and every bearing sways less from side to side.</li><li><b>Weapons follow the swing.</b> In third person a blade now cocks back on the wind-up, runs out along the arm through the blow and finishes ahead of it. Cuts across lie flat and chops come down upright. Thrusts and guards look as before.</li></ul><p>Server owners: restart the server after updating.</p>"
