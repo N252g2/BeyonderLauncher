@@ -14,6 +14,11 @@
   "motd": "<h2>Season 0: Tingen</h2><p>Choose <b>Standard</b> for Beyonder Shaders (shadows, red moonlight, gaslight and fog) or <b>Lite</b> for older computers. Press <b>V</b> to open your Spirit Vision.</p>",
   "news": [
     {
+      "title": "Above the gray fog, restyled",
+      "date": "2026-12-16",
+      "body": "<p>Pack 0.34.0 (Beyonder mod 0.32.0).</p><ul><li><b>A new look for the space above the gray fog.</b> The fog is now a deep, glowing teal, lit from above, rolling up around the palace and low across its floor.</li><li><b>A night sky overhead.</b> A slowly turning sky of stars and nebula clouds in teal, blue and violet.</li><li><b>Red embers.</b> Red lights drift through the air, from small specks to large, soft glows close by.</li><li><b>Figures and the palace.</b> Veiled figures have a cyan outline (The Fool's is red). The palace is now dark stone with glowing copper lines in the floor and bands on the pillars.</li><li>Card names on the table stay readable through the fog. If your computer struggles, turn down 'Gray Fog mist' in the mod's client settings.</li></ul>"
+    },
+    {
       "title": "Only a Seer can tell you",
       "date": "2026-12-16",
       "body": "<p>Pack 0.33.0 (Beyonder mod 0.31.0).</p><ul><li><b>Digestion is hidden.</b> There's no longer a bar, percentage or notice showing how far your potion has settled.</li><li><b>Tarot readings.</b> To find out how far your potion has settled, find a Seer. They use their Tarot Deck on you and you accept with a click in chat. The first card gives a rough sense of how far the potion has settled. The other two each give you a random gift for several minutes. You can be read once per Minecraft day, and a Seer can't read their own cards.</li><li><b>More gray fog.</b> Above the gray fog there's now far more mist: a denser sea and banks rising around the palace. Card names no longer get lost behind it.</li></ul><p>Server owners: restart the server after updating.</p>"
