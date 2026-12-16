@@ -14,6 +14,11 @@
   "motd": "<h2>Season 0: Tingen</h2><p>Choose <b>Standard</b> for Beyonder Shaders (shadows, red moonlight, gaslight and fog) or <b>Lite</b> for older computers. Press <b>V</b> to open your Spirit Vision.</p>",
   "news": [
     {
+      "title": "Townsfolk fill the streets; the Seer's cards and dreams",
+      "date": "2026-12-16",
+      "body": "<p>Pack 0.31.0 (Beyonder mod 0.29.0).</p><ul><li><b>Townsfolk.</b> Passers-by now walk Tingen's streets around you: a busy crowd by day, fewer at dawn and dusk, a few late walkers at night, and nobody on a crimson night. Each has their own look and walks in a bearing, with the same faces and animations as player characters. They stroll, stop in pairs to chat, carry lanterns after dark and hurry away from monsters. Right-click one and they'll say something. Nobody can hurt them.</li><li><b>Tarot (Seer).</b> Craft a Tarot Deck (three paper, an ink sac, a gold nugget) and lay three cards: yourself, your road, what comes. The readings are true: how settled your potion is, danger nearby and which way, the next crimson moon or smog, or a stroke of luck. Lower Sequences read more clearly.</li><li><b>Dream divination (Seer).</b> Sleep through the night to wake with a dream: tonight's crimson moon, today's smog, or a place worth finding, with a spirit marker pointing the way.</li><li><b>Combat hints.</b> New players get a few chat hints on guarding and parrying.</li></ul><p>Server owners: restart the server after updating. Townsfolk numbers are in the server config under 'townsfolk'.</p>"
+    },
+    {
       "title": "Mouths only move to talk",
       "date": "2026-12-11",
       "body": "<p>Pack 0.30.1 (Beyonder mod 0.28.1): mouths only move when people talk.</p><ul><li><b>Talking only.</b> A character's mouth now moves only when they chat or speak on voice chat, and stays shut the rest of the time. Resting smiles and smirks, gritted teeth, fight roars, panting, chewing, yawns and screams are gone.</li><li><b>Eyes and brows stay expressive.</b> Blinks, glances, winces, glares, wide eyes, shut eyes, flushed cheeks and glowing eyes all still show.</li><li><b>Talking always shows.</b> The mouth now moves when you talk while eating, hurt or in bed too.</li></ul><p>Server owners: restart the server after updating.</p>"
