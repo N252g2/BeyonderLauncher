@@ -14,6 +14,11 @@
   "motd": "<h2>Season 0: Tingen</h2><p>Choose <b>Standard</b> for Beyonder Shaders (shadows, red moonlight, gaslight and fog) or <b>Lite</b> for older computers. Press <b>V</b> to open your Spirit Vision.</p>",
   "news": [
     {
+      "title": "Only a Seer can tell you",
+      "date": "2026-12-16",
+      "body": "<p>Pack 0.33.0 (Beyonder mod 0.31.0).</p><ul><li><b>Digestion is hidden.</b> There's no longer a bar, percentage or notice showing how far your potion has settled.</li><li><b>Tarot readings.</b> To find out how far your potion has settled, find a Seer. They use their Tarot Deck on you and you accept with a click in chat. The first card gives a rough sense of how far the potion has settled. The other two each give you a random gift for several minutes. You can be read once per Minecraft day, and a Seer can't read their own cards.</li><li><b>More gray fog.</b> Above the gray fog there's now far more mist: a denser sea and banks rising around the palace. Card names no longer get lost behind it.</li></ul><p>Server owners: restart the server after updating.</p>"
+    },
+    {
       "title": "Above the gray fog",
       "date": "2026-12-16",
       "body": "<p>Pack 0.32.0 (Beyonder mod 0.30.0).</p><ul><li><b>The space above the gray fog.</b> Players given a tarot card's role can rise in mind to a palace adrift on an endless sea of mist, with a long bronze table and a high-backed chair for every card. The Fool sits at the head.</li><li><b>Getting there.</b> Crouch and walk four steps in a tight circle, counterclockwise. Mist swirls up around you, the world greys and narrows, and then the fog parts above. Walk the circle clockwise to come back.</li><li><b>Only your mind goes.</b> Your body stays where you stood, eyes closed. If anything strikes it, you're torn straight back to it.</li><li><b>Veiled.</b> Up there everyone is a figure of mist and light, known only by their card, and what's said there stays there. The Fool can summon every card holder at once.</li></ul><p>Server owners: restart the server after updating. Assign cards with /beyonder fog assign &lt;player&gt; &lt;card&gt;.</p>"
