@@ -14,6 +14,11 @@
   "motd": "<h2>Season 0: Tingen</h2><p>Choose <b>Standard</b> for Beyonder Shaders (shadows, red moonlight, gaslight and fog) or <b>Lite</b> for older computers. Press <b>V</b> to open your Spirit Vision.</p>",
   "news": [
     {
+      "title": "The Tarot Club takes its seats",
+      "date": "2026-12-16",
+      "body": "<p>Pack 0.34.1 (Beyonder mod 0.32.1).</p><ul><li><b>Seats in the order of the cards.</b> Above the gray fog, The Fool sits at the head of the table. I The Magician to X Wheel of Fortune run down his right hand, and XI Justice to XX Judgement down his left, each counting away from him. The World (XXI) sits at the far end, facing The Fool.</li><li>The palace rebuilds once on its own the next time someone rises. Card holders keep their cards and go straight to their new chair.</li></ul>"
+    },
+    {
       "title": "Above the gray fog, restyled",
       "date": "2026-12-16",
       "body": "<p>Pack 0.34.0 (Beyonder mod 0.32.0).</p><ul><li><b>A new look for the space above the gray fog.</b> The fog is now a deep, glowing teal, lit from above, rolling up around the palace and low across its floor.</li><li><b>A night sky overhead.</b> A slowly turning sky of stars and nebula clouds in teal, blue and violet.</li><li><b>Red embers.</b> Red lights drift through the air, from small specks to large, soft glows close by.</li><li><b>Figures and the palace.</b> Veiled figures have a cyan outline (The Fool's is red). The palace is now dark stone with glowing copper lines in the floor and bands on the pillars.</li><li>Card names on the table stay readable through the fog. If your computer struggles, turn down 'Gray Fog mist' in the mod's client settings.</li></ul>"
