@@ -14,6 +14,11 @@
   "motd": "<h2>Season 0: Tingen</h2><p>Choose <b>Standard</b> for Beyonder Shaders (shadows, red moonlight, gaslight and fog) or <b>Lite</b> for older computers. Press <b>V</b> to open your Spirit Vision.</p>",
   "news": [
     {
+      "title": "Characteristics, prayers and power icons",
+      "date": "2026-12-17",
+      "body": "<p>Pack 0.35.0 (Beyonder mod 0.33.0).</p><ul><li><b>Beyonder characteristics.</b> A potion's power is never lost. When a Beyonder who became a monster is brought down by another player and falls back two Sequences, each lost Sequence leaves its characteristic where they fell: a glowing crystal in the pathway's colour. The Gorged sometimes carries one too. At an Apothecary Bench, a characteristic can stand in for its potion's main ingredient.</li><li><b>Prayers and honorific names.</b> Every Tarot card has an honorific name (see /beyonder fog honorific &lt;card&gt;; the card's holder or an op can change it). To pray, light at least two candles around you and say the honorific name in chat. Your words aren't shown in chat, and people nearby only see that you're murmuring a prayer. Prayers rise to the card's holder, who hears them only above the gray fog. From there they can answer you, wherever you are, or bless you with luck and healing.</li><li><b>An icon for every power.</b> All 44 powers have their own pixel-art icon on the ability bar, the Powers page and the ability wheel.</li></ul>"
+    },
+    {
       "title": "The Tarot Club takes its seats",
       "date": "2026-12-16",
       "body": "<p>Pack 0.34.1 (Beyonder mod 0.32.1).</p><ul><li><b>Seats in the order of the cards.</b> Above the gray fog, The Fool sits at the head of the table. I The Magician to X Wheel of Fortune run down his right hand, and XI Justice to XX Judgement down his left, each counting away from him. The World (XXI) sits at the far end, facing The Fool.</li><li>The palace rebuilds once on its own the next time someone rises. Card holders keep their cards and go straight to their new chair.</li></ul>"
